@@ -1,8 +1,11 @@
-# Santuary Website
+
+# Sanctuary Website
 
 Final project for minecraft and web design 2026
 
 Mood Board
+
+[theneofan.github.io/santuary-website/index.html](https://theneofan.github.io/santuary-website/index.html)
 
 ![moodboard](image/README/moodboardUpdated.png)
 
