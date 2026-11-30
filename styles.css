@@ -249,6 +249,12 @@ footer {
   margin: 143px;
 }
 
+.homePageFooterMargin {
+  display: flex;
+  height: 100%;
+  margin: 170px;
+}
+
 .centerText {
   text-align: center;
 }
@@ -259,4 +265,19 @@ footer {
   list-style-position: inside;
   padding-right: 100px;
   font-size: 200%;
+}
+
+#homeTitle {
+  text-align: center;
+  color:#800080;
+  font-size: 80px;
+}
+
+#aboutText {
+  display: flex;
+  font-size: 40px;
+  text-align: center;
+  align-content: center;
+  padding: 100px;
+  box-sizing: border-box;
 }
